@@ -2,9 +2,8 @@
   "name": "smith-bliss-wedding",
   "version": "1.0.0",
   "description": "Cinematic Christian Wedding Invitation for Bliss & Smith",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node local-server.js"
   },
   "engines": {
     "node": ">=18.0.0"
